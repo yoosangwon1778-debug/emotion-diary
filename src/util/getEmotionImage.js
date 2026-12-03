@@ -1,8 +1,8 @@
-import emotion1 from '../assets/emotion1.png'
-import emotion2 from '../assets/emotion2.png'
-import emotion3 from '../assets/emotion3.png'
-import emotion4 from '../assets/emotion4.png'
-import emotion5 from '../assets/emotion5.png'
+import emotion1 from '../assets/rating1.png'
+import emotion2 from '../assets/rating2.png'
+import emotion3 from '../assets/rating3.png'
+import emotion4 from '../assets/rating4.png'
+import emotion5 from '../assets/rating5.png'
 
 export const getEmotionImage=(emotionId)=>{
     switch(emotionId){

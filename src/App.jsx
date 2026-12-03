@@ -18,18 +18,18 @@ const mockData = [
     id: 1,
     createdDate: new Date("2026-12-03").getTime(),
     emotionId: 1,
-    content: '1번 일기 내용'
+    content: '[영화] 인사이드 아웃 2 - 불안이 장면에서 울컥했다'
   },
   {
     id: 2,
     createdDate: new Date("2026-12-01").getTime(),
-    emotionId: 2,
-    content: '2번 일기 내용'
+    emotionId: 3,
+    content: '[드라마] 무빙 1화 - 시작은 느린데 궁금해서 계속 봄'
   },
   {id: 3,
     createdDate: new Date("2026-11-07").getTime(),
-    emotionId: 3,
-    content: '3번 일기 내용'
+    emotionId: 5,
+    content: '[영화] 제목은 비밀 - 중간에 잠들었다'
   }
 ]
 const reducer = (state, action) => {
