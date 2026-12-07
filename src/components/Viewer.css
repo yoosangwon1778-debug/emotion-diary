@@ -41,7 +41,7 @@
 
 
 .content-wrapper {
-    background-color: #e3e3e3;
+    background-color: var(--soft-bg);
     padding: 20px;
     font-size: 20px;
     min-height: 100px;

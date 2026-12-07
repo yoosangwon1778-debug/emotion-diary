@@ -3,9 +3,12 @@ import Header from './../components/Header'
 import Button from './../components/Button'
 import DiaryList from '../components/DiaryList'
 import {DiaryStateContext} from '../App'
+import useTitle from '../hooks/useTitle'
 const Home = () => {
   const [pivotDate,setPivotDate]=useState(new Date())
   const data = useContext(DiaryStateContext)
+  useTitle('감정일기장')
+
   const onIncreamentMonth=()=>{
     setPivotDate(
       new Date(pivotDate.getFullYear(),pivotDate.getMonth()+1)

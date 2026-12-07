@@ -1,7 +1,7 @@
 .EmotionItem {
     padding: 20px;
     text-align: center;
-    background-color: #eee;
+    background-color: var(--sub-bg);
     border-radius: 5px;
     cursor: pointer;
 }
