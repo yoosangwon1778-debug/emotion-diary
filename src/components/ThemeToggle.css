@@ -1,0 +1,10 @@
+.ThemeToggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.ThemeToggle .app-title {
+    margin: 0;
+    font-size: 26px;
+    font-weight: normal;
+}

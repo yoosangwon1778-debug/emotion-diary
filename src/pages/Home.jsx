@@ -1,10 +1,13 @@
-import React, { useState,useContext} from 'react'
+import React, { useState ,useContext} from 'react'
 import Header from './../components/Header'
 import Button from './../components/Button'
 import DiaryList from '../components/DiaryList'
-import { DiaryStateContext } from '../App'
+import {DiaryStateContext} from '../App'
+import useTitle from '../hooks/useTitle'
 const Home = () => {
   const [pivotDate,setPivotDate]=useState(new Date())
+  const data = useContext(DiaryStateContext)
+  useTitle('나의 영화·드라마 리뷰 다이어리')
 
   const onIncreamentMonth=()=>{
     setPivotDate(
@@ -17,13 +20,13 @@ const Home = () => {
     )
   }
 
-  const getMonthlyData=(pivotDate,data)=>{
+  const getMonthlyData =(pivotDate,data)=>{
     const beginTime=new Date(
       pivotDate.getFullYear(),
       pivotDate.getMonth(),
       1,0,0,0
     )
-     const endTime=new Date(
+    const endTime=new Date(
       pivotDate.getFullYear(),
       pivotDate.getMonth()+1,
       0,23,59,59
@@ -32,8 +35,7 @@ const Home = () => {
       (item)=>beginTime<=item.createdDate && item.createdDate <= endTime
     )
   }
-  const data=useContext(DiaryStateContext)
-  const monthlyData=getMonthlyData(pivotDate,data)
+  const monthlyData= getMonthlyData(pivotDate,data)
 
   return (
     <div>
@@ -42,6 +44,7 @@ const Home = () => {
         title={`${pivotDate.getFullYear()}년 ${pivotDate.getMonth()+1}월`}
         rightChild={<Button text=">" onClick={onIncreamentMonth}/>}
       />
+
       <DiaryList data={monthlyData}/>
     </div>
   )
