@@ -3,6 +3,10 @@
     align-items: center;
     justify-content: space-between;
 }
+.ThemeToggle .Button:hover {
+    background-color: var(--text);
+    color: var(--bg);
+}
 .ThemeToggle .app-title {
     margin: 0;
     font-size: 26px;
